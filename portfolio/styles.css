@@ -10,12 +10,12 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --page: #20211f;
-  --panel: #292a27;
-  --ink: #e9e9e2;
-  --soft: #b5b7ab;
-  --line: #41433c;
-  --focus: #c8c9b8;
+  --page: #202020;
+  --panel: #292929;
+  --ink: #e9e9e9;
+  --soft: #b7b7b7;
+  --line: #424242;
+  --focus: #c9c9c9;
 }
 * { box-sizing: border-box; }
 body { margin: 0; color: var(--ink); background: var(--page); }
@@ -124,8 +124,6 @@ li { margin-bottom: .25rem; }
 }
 .guide-header h2 { margin: 0; font-size: 1.2rem; }
 .guide-body { padding: .55rem var(--guide-gutter) var(--guide-gutter); overflow: auto; }
-.guide-body ol { padding-left: 1.25em; }
-#guide blockquote { margin: .8rem 0; padding-left: 1rem; border-left: 2px solid var(--line); }
 #guide::backdrop { background: rgb(0 0 0 / .45); }
 @media(max-width: 520px) {
   .masthead--project { grid-template-columns: 36px minmax(0,1fr) 88px; gap: .15rem; }
