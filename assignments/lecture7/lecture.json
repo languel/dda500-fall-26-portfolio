@@ -2,7 +2,12 @@
   "title": "Worlds",
   "source_title": "W07-Worlds",
   "description": "An introduction to making a self-contained microworld, with references for 3D editing, spatial capture, and locally running characters.",
-  "note": "The Blender view shows how a frame can document the construction of a world. The live project lets visitors experience the space for themselves.",
+  "note": "Auric uses platforms, embers, and a shrine to give players a reason to explore. The Moonwell Quarter image shows another side of worldbuilding, framing a street through an arch.",
+  "video": {
+    "file": "auric-playthrough.mp4",
+    "poster": "auric-poster.webp",
+    "caption": "Auric — The Ember Road · 1-minute playthrough"
+  },
   "images": [
     {
       "file": "moonwell-quarter.webp",

@@ -20,6 +20,7 @@ class Lecture:
     description: str
     note: str
     images: list[dict[str, str]]
+    video: dict[str, str] | None = None
 
     @property
     def slug(self):
@@ -141,6 +142,12 @@ def copy_heading(title, source):
 
 def art(project):
     figures = []
+    if project.video:
+        video = project.video
+        src = media(project, video["file"])
+        poster = media(project, video["poster"])
+        label = escape(video["caption"], quote=True)
+        figures.append(f'<figure class="art"><video controls playsinline preload="none" poster="{poster}" aria-label="{label}"><source src="{src}" type="video/mp4"></video><figcaption>{label}</figcaption></figure>')
     for sample in project.images:
         src = media(project, sample["file"])
         alt = escape(sample["alt"], quote=True)
