@@ -30,7 +30,7 @@ class LinkCheck(HTMLParser):
 
 
 def check(root):
-    pages = [root / "index.html", *root.glob("portfolio/*.html"), *root.glob("assignments/**/*.html")]
+    pages = [root / "index.html", *root.glob("portfolio/*.html"), *root.glob("notes/*.html"), *root.glob("assignments/**/*.html")]
     archives = set()
     for page in pages:
         parser = LinkCheck(root, page)

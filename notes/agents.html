@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents · DDA500 Fall 2026</title>
+<script src="../portfolio/theme.js"></script>
+<link rel="stylesheet" href="../portfolio/styles.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#notes-main">Skip to content</a>
+<header class="masthead notes-masthead">
+  <a class="course-home" href="index.html">Creative Practice with AI</a>
+  <div class="tools"><a class="demo-link" href="../portfolio/index.html">Portfolio demo</a>
+  <button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main class="notes-layout" id="notes-main">
+  <nav class="course-nav" aria-label="Course navigation">
+    <details class="course-menu" open>
+      <summary>Course contents</summary>
+      <div class="course-links">
+        <h2>Lectures</h2><ul><li><a href="intro.html">Intro &amp; Scope</a></li><li><a href="problem-solving.html">Problem Solving</a></li><li><a href="agents.html" aria-current="page">Agents</a></li><li><a href="art.html">But Is It Art?</a></li><li><a href="diffusion.html">Diffusion</a></li><li><a href="video.html">Video</a></li><li><a href="worlds.html">Worlds</a></li></ul>
+        <h2>Course guides</h2><ul><li><a href="studio.html">Studio Guide</a></li><li><a href="final-project.html">Final Project &amp; Portfolio</a></li><li><a href="happenings.html">Happenings &amp; References</a></li></ul>
+      </div>
+    </details>
+  </nav>
+<article class="notes-document">
+  <header class="notes-hero">
+    <p class="kicker">Lecture 3 · W03</p>
+    <h1>Agents</h1>
+    <p class="notes-intro">The studio uses a coding agent to make a small project and deploy it. The class board collects starting points for games, writing, drawing, and 3D experiences, alongside browser technologies and Git terms.</p>
+  </header>
+  <nav class="page-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#work-in-observable-steps">Work in observable steps</a></li><li><a href="#pick-the-smallest-medium-that-serves-the-idea">Pick the smallest medium that serves the idea</a></li><li><a href="#studio-deliverable">Studio deliverable</a></li><li><a href="#reading-and-references">Reading and references</a></li></ul></nav>
+
+  <section class="notes-section" aria-labelledby="work-in-observable-steps"><h2 id="work-in-observable-steps">Work in observable steps</h2><p>A coding agent can inspect files, edit them, and run tools. Define the boundaries in which it can work and how you will check the output. Begin with a single interaction that should work on an ordinary browser visit. Give the agent the starting file, the inputs, and what successful behavior looks like. Ask for a small change, review the diff, open the page, and try the interaction yourself.</p>
+<p>A Git <strong>repository</strong> records the project history. A <strong>branch</strong> names a line of work. A <strong>worktree</strong> gives a branch a separate checkout. A <strong>deploy</strong> publishes a build to its destination. A successful commit or push says little about whether the deployed URL works. Test both the source checkout and the published page.</p></section>
+<section class="notes-section" aria-labelledby="pick-the-smallest-medium-that-serves-the-idea"><h2 id="pick-the-smallest-medium-that-serves-the-idea">Pick the smallest medium that serves the idea</h2><p>p5.js works well for sketches with an explicit drawing loop. Three.js gives you a scene, camera, lights, and assets for spatial work. A physics engine can help when contact and movement are central to a design. WebGPU and browser inference runtimes are worth investigating if the project needs GPU compute or an embedded model. Try the work on a second machine before treating those features as baseline requirements.</p>
+<p>The board juxtaposes made-with-code artworks, text-driven narrative sites, animated mascots, 3D starter projects, and simulated characters. Read each as an example of a relationship between code and experience. Ask what you could rebuild in a day, and where the complexity actually lives.</p></section>
+<section class="notes-section" aria-labelledby="studio-deliverable"><h2 id="studio-deliverable">Studio deliverable</h2><p>The board asks for links to the GitHub project and the deployed result. Make the experience discoverable with a clear starting state, controls that can be learned quickly, and attribution for borrowed assets. Document one consequential author decision, one change the agent made, and one thing you tested yourself. Save a local copy that can be reopened with short setup instructions.</p></section>
+<section class="notes-section" aria-labelledby="reading-and-references"><h2 id="reading-and-references">Reading and references</h2><ul><li><a href="https://languel.github.io/homework/">In-class homework demo</a></li><li><a href="https://github.com/languel/portfolio-example">Instructor portfolio example</a></li><li><a href="https://artport.whitney.org/commissions/software-structures-2016/map.html">Software Structures — Whitney Artport</a></li><li><a href="https://the-waste-land.netlify.app/">The Waste Land</a></li><li><a href="https://invisible-cities.vercel.app/">Invisible Cities interactive reference</a></li><li><a href="https://arxiv.org/abs/2304.03442">Generative Agents</a></li><li><a href="https://github.com/a16z-infra/ai-town">AI Town</a></li><li><a href="https://threejseval.com/">threejseval</a></li></ul></section>
+  <nav class="page-links" aria-label="Adjacent notes"><a href="problem-solving.html"><span>Previous</span>Problem Solving</a><a href="art.html"><span>Next</span>But Is It Art?</a></nav>
+</article>
+</main>
+<script src="notes.js" defer></script>
+</body>
+</html>

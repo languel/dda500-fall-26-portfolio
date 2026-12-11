@@ -1,9 +1,16 @@
 # Creative Practice with AI · DDA500 Fall 2026
 
-A local portfolio demo for seven lectures. Open [the gallery](portfolio/index.html) directly in a browser, or serve the project with `python3 -m http.server 8000 --bind 127.0.0.1` and visit `http://localhost:8000/portfolio/`.
+[Open the lecture notes](notes/index.html) for seven lectures, a studio guide, final-project requirements, and a reading guide. The [original portfolio demo](portfolio/index.html) contains lecture media samples and downloadable packs.
 
-The sample packs are in [assignments/](assignments/). Each `lecture1` through `lecture7` folder contains its images, lecture content, and a Markdown list of references and image credits. Both lectures originally labeled W04 retain that label on their detail pages.
+Edit the Markdown files in [notes/content/](notes/content/). Both editions are static and can be opened directly or served with a local web server.
 
-Run `python3 portfolio/build.py` to regenerate the static pages and ZIPs, then run `python3 scripts/check_portfolio.py` to verify the links and packaged files.
+```sh
+python3 portfolio/build.py
+python3 -m notes.build
+python3 scripts/check_portfolio.py
+python3 -m http.server 8000 --bind 127.0.0.1
+```
 
-Adapted from [languel/portfolio-cpai](https://github.com/languel/portfolio-cpai) at commit `2ae3ae0`.
+GitHub Pages rebuilds and verifies the site after each push to `main`. The workflow stages only `index.html`, `portfolio/`, `assignments/`, and `notes/`. The private course source collection is kept locally in `.course-sources/`.
+
+The portfolio demo was adapted from [languel/portfolio-cpai](https://github.com/languel/portfolio-cpai) at commit `2ae3ae0`.

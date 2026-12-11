@@ -23,8 +23,9 @@ jobs:
         run: |
           site="$RUNNER_TEMP/portfolio-site"
           mkdir -p "$site"
-          git archive HEAD index.html portfolio assignments | tar -x --exclude=portfolio/deliverables -C "$site"
+          git archive HEAD index.html portfolio assignments notes | tar -x --exclude=portfolio/deliverables -C "$site"
           python3 "$site/portfolio/build.py"
+          (cd "$site" && python3 -B -m notes.build)
           python3 scripts/check_portfolio.py "$site"
       - name: Upload site
         uses: actions/upload-pages-artifact@v5

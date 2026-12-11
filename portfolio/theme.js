@@ -12,7 +12,8 @@ if (choice !== 'dark' && choice !== 'light') {
 document.documentElement.dataset.theme = choice;
 document.addEventListener('DOMContentLoaded', () => {
   const guide = document.getElementById('guide');
-  document.getElementById('about').onclick = () => guide.showModal();
+  const about = document.getElementById('about');
+  if (about && guide) about.onclick = () => guide.showModal();
   const button = document.getElementById('theme');
   function label() {
     const dark = choice === 'dark';

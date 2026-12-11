@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diffusion · DDA500 Fall 2026</title>
+<script src="../portfolio/theme.js"></script>
+<link rel="stylesheet" href="../portfolio/styles.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#notes-main">Skip to content</a>
+<header class="masthead notes-masthead">
+  <a class="course-home" href="index.html">Creative Practice with AI</a>
+  <div class="tools"><a class="demo-link" href="../portfolio/index.html">Portfolio demo</a>
+  <button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main class="notes-layout" id="notes-main">
+  <nav class="course-nav" aria-label="Course navigation">
+    <details class="course-menu" open>
+      <summary>Course contents</summary>
+      <div class="course-links">
+        <h2>Lectures</h2><ul><li><a href="intro.html">Intro &amp; Scope</a></li><li><a href="problem-solving.html">Problem Solving</a></li><li><a href="agents.html">Agents</a></li><li><a href="art.html">But Is It Art?</a></li><li><a href="diffusion.html" aria-current="page">Diffusion</a></li><li><a href="video.html">Video</a></li><li><a href="worlds.html">Worlds</a></li></ul>
+        <h2>Course guides</h2><ul><li><a href="studio.html">Studio Guide</a></li><li><a href="final-project.html">Final Project &amp; Portfolio</a></li><li><a href="happenings.html">Happenings &amp; References</a></li></ul>
+      </div>
+    </details>
+  </nav>
+<article class="notes-document">
+  <header class="notes-hero">
+    <p class="kicker">Lecture 5 · W04</p>
+    <h1>Diffusion</h1>
+    <p class="notes-intro">This session introduces streaming diffusion on a Mac and points to ComfyUI, TouchDesigner, and p5.js as places to build a live image workflow.</p>
+  </header>
+  <nav class="page-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#from-one-image-to-a-stream">From one image to a stream</a></li><li><a href="#divide-the-work-across-tools">Divide the work across tools</a></li><li><a href="#studio-exercise">Studio exercise</a></li><li><a href="#reading-and-references">Reading and references</a></li></ul></nav>
+
+  <section class="notes-section" aria-labelledby="from-one-image-to-a-stream"><h2 id="from-one-image-to-a-stream">From one image to a stream</h2><p>Diffusion-based image generation starts with noise or an image representation and iteratively constructs or modifies a visual result. Text or visual conditions guide the process. A live workflow repeats it while an input changes. The practical questions become how often the system can generate an output, how quickly the output responds to the input, and how much detail or consistency it preserves between frames.</p>
+<p>A low-latency image generator may still sit inside a slow pipeline. Separate source capture, input conversion, model inference, and display when measuring it. Compare perceived responsiveness while moving or drawing, then check image quality in a still. Lower input resolution, sampling effort, or update rate in separate tests so you can see what each change costs.</p></section>
+<section class="notes-section" aria-labelledby="divide-the-work-across-tools"><h2 id="divide-the-work-across-tools">Divide the work across tools</h2><p>Use a browser sketch or a TouchDesigner network to capture and shape an input. Use a visual model graph when it helps you inspect conditions and reproduce the image settings. Genereti contributes live visual, sound, and code nodes in a ComfyUI workflow. The board also points to tools for running language models locally. Those tools address a different stage if you add a text assistant or generate prompts programmatically.</p>
+<p>A live study can be deliberately small. Try one input, one visual transformation, and one display. Map a control that a viewer can discover. Save one known-good graph or sketch and its dependencies before you tune the system.</p></section>
+<section class="notes-section" aria-labelledby="studio-exercise"><h2 id="studio-exercise">Studio exercise</h2><p>Make a source that is easy to repeat, such as a moving outline or a looped webcam clip. Capture the source and output together. Test one setting for responsiveness and a different setting for resemblance to the source. Describe the trade-off and show which setting you would keep for a live presentation.</p></section>
+<section class="notes-section" aria-labelledby="reading-and-references"><h2 id="reading-and-references">Reading and references</h2><ul><li><a href="https://github.com/languel/genereti">Genereti</a></li><li><a href="https://comfy.org/">Comfy</a></li><li><a href="https://mlxserve.com/">MLXServe</a></li><li><a href="https://unsloth.ai/">Unsloth</a></li><li><a href="https://unsloth.ai/docs/models/qwen-image-2.1">Qwen Image local workflow — Unsloth</a></li></ul></section>
+  <nav class="page-links" aria-label="Adjacent notes"><a href="art.html"><span>Previous</span>But Is It Art?</a><a href="video.html"><span>Next</span>Video</a></nav>
+</article>
+</main>
+<script src="notes.js" defer></script>
+</body>
+</html>

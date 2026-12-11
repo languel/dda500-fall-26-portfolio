@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Worlds · DDA500 Fall 2026</title>
+<script src="../portfolio/theme.js"></script>
+<link rel="stylesheet" href="../portfolio/styles.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#notes-main">Skip to content</a>
+<header class="masthead notes-masthead">
+  <a class="course-home" href="index.html">Creative Practice with AI</a>
+  <div class="tools"><a class="demo-link" href="../portfolio/index.html">Portfolio demo</a>
+  <button type="button" id="theme" aria-label="Switch to dark mode" title="Switch to dark mode">☾</button></div>
+</header>
+<main class="notes-layout" id="notes-main">
+  <nav class="course-nav" aria-label="Course navigation">
+    <details class="course-menu" open>
+      <summary>Course contents</summary>
+      <div class="course-links">
+        <h2>Lectures</h2><ul><li><a href="intro.html">Intro &amp; Scope</a></li><li><a href="problem-solving.html">Problem Solving</a></li><li><a href="agents.html">Agents</a></li><li><a href="art.html">But Is It Art?</a></li><li><a href="diffusion.html">Diffusion</a></li><li><a href="video.html">Video</a></li><li><a href="worlds.html" aria-current="page">Worlds</a></li></ul>
+        <h2>Course guides</h2><ul><li><a href="studio.html">Studio Guide</a></li><li><a href="final-project.html">Final Project &amp; Portfolio</a></li><li><a href="happenings.html">Happenings &amp; References</a></li></ul>
+      </div>
+    </details>
+  </nav>
+<article class="notes-document">
+  <header class="notes-hero">
+    <p class="kicker">Lecture 7 · W07</p>
+    <h1>Worlds</h1>
+    <p class="notes-intro">Make an interactive microworld. The brief sets three minimum ingredients: a place, a creature, and an interaction. Choose the form and platform, give the world its own limits, and export a self-contained project.</p>
+  </header>
+  <nav class="page-contents" aria-label="On this page"><h2>On this page</h2><ul><li><a href="#start-with-place-creature-and-action">Start with place, creature, and action</a></li><li><a href="#match-the-representation-to-the-interaction">Match the representation to the interaction</a></li><li><a href="#studio-deliverable">Studio deliverable</a></li><li><a href="#reading-and-references">Reading and references</a></li></ul></nav>
+<figure class="art notes-demo">
+  <video controls playsinline preload="none" poster="../assignments/lecture7/auric-poster.webp" aria-label="Auric — The Ember Road playthrough">
+    <source src="../assignments/lecture7/auric-playthrough.mp4" type="video/mp4">
+  </video>
+  <figcaption>Auric — The Ember Road · Class demo by Liubo Borissov</figcaption>
+</figure>
+  <section class="notes-section" aria-labelledby="start-with-place-creature-and-action"><h2 id="start-with-place-creature-and-action">Start with place, creature, and action</h2><p>Give the place a readable boundary or route. Decide what makes the creature feel present. It can be player-controlled, scripted, responsive to input, or driven by a model. Give the visitor an action that changes what they can see or do. A short, intentional vignette can communicate a world through a doorway, an overheard conversation, or a changed object.</p>
+<p>Prototype the action before expanding the map. Set up a starting state, a response, and a satisfying change. Then add just enough light, composition, geometry, or sound to make the action legible. In <strong>Auric — The Ember Road</strong>, platforms and embers teach the route. The shrine gives the route an ending.</p></section>
+<section class="notes-section" aria-labelledby="match-the-representation-to-the-interaction"><h2 id="match-the-representation-to-the-interaction">Match the representation to the interaction</h2><p>A 2D scene or a simple blockout is enough for many interactions. A mesh supports discrete surfaces and objects. 3D Gaussian splats are useful for rendering captured appearance, but often need separate simplified geometry when you want walkable space, collisions, or stable interaction targets. Test the representation on the intended device instead of assuming a demo in an editor will transfer directly.</p>
+<p>The board places capture tools and spatial editors alongside examples of animated worlds and local inference. A locally running character still needs state, a way to act, and behavior that the visitor can interpret. A scripted character can be a good baseline before you add inference.</p></section>
+<section class="notes-section" aria-labelledby="studio-deliverable"><h2 id="studio-deliverable">Studio deliverable</h2><p>Export the vignette as a self-contained web page or application. Reopen the export in a fresh browser or on a second machine. Check the entry point, progress or restart behavior, missing assets, and instructions. Record one path through the experience that shows the place, creature, and interaction together.</p></section>
+<section class="notes-section" aria-labelledby="reading-and-references"><h2 id="reading-and-references">Reading and references</h2><ul><li><a href="https://languel.github.io/threeditor/">Threeditor</a></li><li><a href="https://atlas.worldlabs.ai/">Atlas — World Labs</a></li><li><a href="https://worldlabs.ai/blog/atlas-realtime">Frameboy: Atlas in Real-time</a></li><li><a href="https://www.kiriengine.app/">KIRI Engine</a></li><li><a href="https://danybittel.ch/macro">Macro Splats — Dany Bittel</a></li><li><a href="https://rive.app/">Rive</a></li><li><a href="https://languel.github.io/seloai">SeloAI local WebGPU village</a></li><li><a href="https://github.com/a16z-infra/ai-town">AI Town</a></li></ul></section>
+  <nav class="page-links" aria-label="Adjacent notes"><a href="video.html"><span>Previous</span>Video</a><a href="studio.html"><span>Next</span>Studio Guide</a></nav>
+</article>
+</main>
+<script src="notes.js" defer></script>
+</body>
+</html>
