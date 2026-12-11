@@ -1,0 +1,18 @@
+{
+  "title": "Intro & Scope",
+  "source_title": "W01 - Intro & Scope",
+  "description": "An opening survey of AI history, current debates about capability, and the tools available for creative practice.",
+  "note": "Put the two lecture slides side by side. One asks what pre-training can still deliver, and the other asks what might follow it.",
+  "images": [
+    {
+      "file": "pretraining.webp",
+      "alt": "Slide from the lecture showing a speaker beside a list of reasons pre-training might reach a limit.",
+      "caption": "Lecture slide · The limits of pre-training"
+    },
+    {
+      "file": "long-term.webp",
+      "alt": "Slide listing traits discussed in relation to future AI systems.",
+      "caption": "Lecture slide · What comes next"
+    }
+  ]
+}

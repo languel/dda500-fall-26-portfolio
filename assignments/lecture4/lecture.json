@@ -1,0 +1,13 @@
+{
+  "title": "But Is It Art?",
+  "source_title": "W04 - But Is It Art?",
+  "description": "A discussion of computer-made art, authorship, and artistic intent, paired with hands-on experiments with image generators.",
+  "note": "Use the illustration to ask where the visual decisions happened. A finished image leaves the prompt, selection, and revisions out of view.",
+  "images": [
+    {
+      "file": "image-study.webp",
+      "alt": "A stylized figure in green trousers beside a potted plant and orange tiled wall.",
+      "caption": "Image-generation study · Lecture example"
+    }
+  ]
+}

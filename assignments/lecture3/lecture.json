@@ -1,0 +1,13 @@
+{
+  "title": "Agents",
+  "source_title": "W03 Agents",
+  "description": "A studio session on building with coding agents, with starter projects in web portfolios, 3D scenes, games, and interactive writing.",
+  "note": "The demo captures a piece of the conversation. Pair it with the deployed result so a reader can compare the instructions with what actually runs.",
+  "images": [
+    {
+      "file": "agent-demo.webp",
+      "alt": "A dark chat interface showing the prompts and responses from the in-class coding-agent demo.",
+      "caption": "Coding-agent conversation · In-class demo"
+    }
+  ]
+}

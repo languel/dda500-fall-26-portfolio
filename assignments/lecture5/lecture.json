@@ -1,0 +1,18 @@
+{
+  "title": "Diffusion",
+  "source_title": "W04 - Diffusion",
+  "description": "A short survey of streaming diffusion on Mac, with ComfyUI, TouchDesigner, and p5.js as possible environments for a live visual workflow.",
+  "note": "The two previews point to different parts of a local setup. Genereti is a ComfyUI node project, while MLXServe serves language models on Mac.",
+  "images": [
+    {
+      "file": "genereti.webp",
+      "alt": "A GitHub preview identifying Genereti as ComfyUI nodes for live visuals, sound, and code.",
+      "caption": "Genereti · GitHub repository preview"
+    },
+    {
+      "file": "mlxserve.webp",
+      "alt": "An MLXServe screenshot with an open chat and a list of available models.",
+      "caption": "MLXServe · Publisher preview"
+    }
+  ]
+}

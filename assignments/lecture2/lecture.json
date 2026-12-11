@@ -1,0 +1,18 @@
+{
+  "title": "Problem Solving",
+  "source_title": "W02 Problem solving",
+  "description": "A reading and tool survey that puts Vernor Vinge’s singularity essay alongside fiction and options for working with local models.",
+  "note": "Pair one reading with a hands-on trial. What changes when you can inspect and rerun the workflow locally?",
+  "images": [
+    {
+      "file": "comfy.webp",
+      "alt": "Comfy’s yellow logo on a layered purple graphic.",
+      "caption": "Comfy · Publisher preview"
+    },
+    {
+      "file": "ollama.webp",
+      "alt": "The black line-art Ollama mascot on a white background.",
+      "caption": "Ollama · Publisher preview"
+    }
+  ]
+}

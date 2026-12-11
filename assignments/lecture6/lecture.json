@@ -1,0 +1,18 @@
+{
+  "title": "Video",
+  "source_title": "W06 - Video",
+  "description": "A look at AI-assisted video workflows, from storyboarding and shot development to editing, animation, and video generation.",
+  "note": "Compare the storyboard with the color still. The panels work out action and framing, while the still shows the lighting and visual detail of one shot.",
+  "images": [
+    {
+      "file": "shadow-storyboard.webp",
+      "alt": "A grid of black-and-white storyboard panels featuring an office worker and his shadow.",
+      "caption": "Storyboard for The Shadow That Said No · Ruizhen"
+    },
+    {
+      "file": "shadow-still.webp",
+      "alt": "An animated office worker with a briefcase walking along a sunny city street.",
+      "caption": "Color still from The Shadow That Said No · Ruizhen"
+    }
+  ]
+}
